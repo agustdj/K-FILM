@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --border: #27272a;
+  --background: #09090b;
+}
+
+body {
+  background: #000000; 
+  font-family: Inter, sans-serif;
+  color: #000000;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
