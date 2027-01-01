@@ -45,16 +45,16 @@ export default function TrendingRow() {
     });
   };
 
-  if (loading) {
-    return (
-      <section className="py-10">
-        <h2 className="mb-5 text-2xl font-bold text-white">Trending Now</h2>
-        {/* <div className="flex justify-center items-center py-6">
-          <div className="w-8 h-8 border-4 border-gray-700 border-t-purple-500 rounded-full animate-spin" />
-        </div> */}
-      </section>
-    );
-  }
+  // if (loading) {
+  //   return (
+  //     <section className="py-10">
+  //       <h2 className="mb-5 text-2xl font-bold text-white">Trending Now</h2>
+  //       <div className="flex justify-center items-center py-6">
+  //         <div className="w-8 h-8 border-4 border-gray-700 border-t-purple-500 rounded-full animate-spin" />
+  //       </div>
+  //     </section>
+  //   );
+  // }
 
   if (error) {
     return (
